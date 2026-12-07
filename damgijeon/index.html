@@ -13,8 +13,9 @@ h1{font-size:22px;margin:0 0 2px;letter-spacing:-.02em}
 input{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin-bottom:14px}
 ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
-.meta{color:var(--sub);font-size:12px;display:flex;gap:8px;align-items:center}
-.no{font-weight:700;color:var(--accent)}
+.meta{color:var(--sub);font-size:12px;display:flex;gap:10px;align-items:center}
+.no{font-weight:800;font-size:22px;color:var(--accent);letter-spacing:-.02em}
+li:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .title{font-weight:700;margin:4px 0 2px;letter-spacing:-.01em}
 .prod{color:var(--sub);font-size:14px;margin:0 0 10px}
 .row{display:flex;gap:8px;align-items:center}
@@ -26,17 +27,20 @@ footer{color:var(--sub);font-size:12px;margin-top:24px;text-align:center}
 <body><main>
 <p class="disc">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 <h1>카트검문소</h1>
-<p class="lead">쇼츠에 나온 상품 링크예요. 최신 영상이 맨 위에 있어요.</p>
-<input id="q" type="search" placeholder="영상 제목이나 상품명으로 찾기" aria-label="검색">
+<p class="lead">영상 마지막에 나온 <b>번호</b>로 찾으세요. 최신 영상이 맨 위에 있어요.</p>
+<input id="q" type="search" placeholder="번호(예: 12) 또는 상품명" inputmode="search" aria-label="검색">
 <ol>
-<li data-s="야채·피자 호빵, 반죽이 쫄깃한 이유 삼립호빵 발효미종 4입 호빵, 생생야채 1봉 + 듬뿍피자 1봉, 2봉"><div class="meta"><span class="no">#5</span><span>12.02</span></div><p class="title">야채·피자 호빵, 반죽이 쫄깃한 이유</p><p class="prod">삼립호빵 발효미종 4입 호빵, 생생야채 1봉 + 듬뿍피자 1봉, 2봉</p><div class="row"><a class="buy" href="https://toss.shopping/_m/b67piZd9" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/Hg72g5WmAww" target="_blank" rel="noopener">영상</a></div></li>
-<li data-s="냄비 꺼내기 귀찮을 때 국물 한 그릇? 삼호어묵 오뎅한그릇 후기 요약 삼호어묵 시원한 오뎅한그릇, 360g, 6개"><div class="meta"><span class="no">#4</span><span>12.01</span></div><p class="title">냄비 꺼내기 귀찮을 때 국물 한 그릇? 삼호어묵 오뎅한그릇 후기 요약</p><p class="prod">삼호어묵 시원한 오뎅한그릇, 360g, 6개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/Bh0ZANjt" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/_5MmVqrlskQ" target="_blank" rel="noopener">영상</a></div></li>
-<li data-s="붕어빵 트럭 못 찾았다면? 비비고 단팥붕어빵 구매자 후기 정리 비비고 단팥붕어빵, 300g, 3개"><div class="meta"><span class="no">#3</span><span>11.20</span></div><p class="title">붕어빵 트럭 못 찾았다면? 비비고 단팥붕어빵 구매자 후기 정리</p><p class="prod">비비고 단팥붕어빵, 300g, 3개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/trlQym0o" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/BSfcCNMZXrY" target="_blank" rel="noopener">영상</a></div></li>
-<li data-s="추운 날 달달한 한 잔 생각날 때? 미떼 핫초코 오리지날 후기 정리 동서 미떼 핫초코 오리지날, 30g, 10스틱, 3개"><div class="meta"><span class="no">#2</span><span>11.19</span></div><p class="title">추운 날 달달한 한 잔 생각날 때? 미떼 핫초코 오리지날 후기 정리</p><p class="prod">동서 미떼 핫초코 오리지날, 30g, 10스틱, 3개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/37k9nUPs" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/O2NJ2tQ1vAE" target="_blank" rel="noopener">영상</a></div></li>
-<li data-s="껍질 까기 귀찮은 밤, 봉지째 먹는 간식 있을까? 산과들에 윤서의달밤 산과들에 윤서의달밤, 30g, 20봉"><div class="meta"><span class="no">#1</span><span>11.14</span></div><p class="title">껍질 까기 귀찮은 밤, 봉지째 먹는 간식 있을까? 산과들에 윤서의달밤</p><p class="prod">산과들에 윤서의달밤, 30g, 20봉</p><div class="row"><a class="buy" href="https://toss.shopping/_m/BHMWoxvd" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/xsTPRStz4dw" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n6" data-no="6" data-s="문방구 과자 20종, 한 박스에 담긴 정체 추억의 문방구 과자 20종, 1세트"><div class="meta"><span class="no">6번</span><span>12.04</span></div><p class="title">문방구 과자 20종, 한 박스에 담긴 정체</p><p class="prod">추억의 문방구 과자 20종, 1세트</p><div class="row"><a class="buy" href="https://toss.shopping/_m/xtMn1whj" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/cTXzkqfucd4" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n5" data-no="5" data-s="야채·피자 호빵, 반죽이 쫄깃한 이유 삼립호빵 발효미종 4입 호빵, 생생야채 1봉 + 듬뿍피자 1봉, 2봉"><div class="meta"><span class="no">5번</span><span>12.02</span></div><p class="title">야채·피자 호빵, 반죽이 쫄깃한 이유</p><p class="prod">삼립호빵 발효미종 4입 호빵, 생생야채 1봉 + 듬뿍피자 1봉, 2봉</p><div class="row"><a class="buy" href="https://toss.shopping/_m/b67piZd9" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/Hg72g5WmAww" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n4" data-no="4" data-s="냄비 꺼내기 귀찮을 때 국물 한 그릇? 삼호어묵 오뎅한그릇 후기 요약 삼호어묵 시원한 오뎅한그릇, 360g, 6개"><div class="meta"><span class="no">4번</span><span>12.01</span></div><p class="title">냄비 꺼내기 귀찮을 때 국물 한 그릇? 삼호어묵 오뎅한그릇 후기 요약</p><p class="prod">삼호어묵 시원한 오뎅한그릇, 360g, 6개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/Bh0ZANjt" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/_5MmVqrlskQ" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n3" data-no="3" data-s="붕어빵 트럭 못 찾았다면? 비비고 단팥붕어빵 구매자 후기 정리 비비고 단팥붕어빵, 300g, 3개"><div class="meta"><span class="no">3번</span><span>11.20</span></div><p class="title">붕어빵 트럭 못 찾았다면? 비비고 단팥붕어빵 구매자 후기 정리</p><p class="prod">비비고 단팥붕어빵, 300g, 3개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/trlQym0o" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/BSfcCNMZXrY" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n2" data-no="2" data-s="추운 날 달달한 한 잔 생각날 때? 미떼 핫초코 오리지날 후기 정리 동서 미떼 핫초코 오리지날, 30g, 10스틱, 3개"><div class="meta"><span class="no">2번</span><span>11.19</span></div><p class="title">추운 날 달달한 한 잔 생각날 때? 미떼 핫초코 오리지날 후기 정리</p><p class="prod">동서 미떼 핫초코 오리지날, 30g, 10스틱, 3개</p><div class="row"><a class="buy" href="https://toss.shopping/_m/37k9nUPs" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/O2NJ2tQ1vAE" target="_blank" rel="noopener">영상</a></div></li>
+<li id="n1" data-no="1" data-s="껍질 까기 귀찮은 밤, 봉지째 먹는 간식 있을까? 산과들에 윤서의달밤 산과들에 윤서의달밤, 30g, 20봉"><div class="meta"><span class="no">1번</span><span>11.14</span></div><p class="title">껍질 까기 귀찮은 밤, 봉지째 먹는 간식 있을까? 산과들에 윤서의달밤</p><p class="prod">산과들에 윤서의달밤, 30g, 20봉</p><div class="row"><a class="buy" href="https://toss.shopping/_m/BHMWoxvd" rel="sponsored nofollow noopener" target="_blank">토스쇼핑에서 보기</a><a class="vid" href="https://youtube.com/shorts/xsTPRStz4dw" target="_blank" rel="noopener">영상</a></div></li>
 </ol>
 <footer>@damgijeone · 가격·재고는 판매 페이지에서 확인해 주세요</footer>
 </main><script>
 const q=document.getElementById('q'),items=[...document.querySelectorAll('li[data-s]')];
-q&&q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();items.forEach(li=>{li.hidden=v&&!li.dataset.s.includes(v)})});
+function f(){const v=q.value.trim().toLowerCase().replace(/\s*번$/,''),n=v.replace(/^#/,'');
+items.forEach(li=>{li.hidden=!!v&&(/^\d+$/.test(n)?li.dataset.no!==n:!li.dataset.s.includes(v))})}
+q&&q.addEventListener('input',f);
 </script></body></html>
